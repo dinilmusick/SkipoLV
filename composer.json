@@ -1,0 +1,58 @@
+{
+  "name": "ultrst-armada/skipolv",
+  "description": "SkipoLV Laravel application composition, scaffolding, and verification engine",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "SkipoLV\\": "src/"
+    }
+  },
+  "bin": [
+    "bin/skipo"
+  ],
+  "require": {
+    "php": ">=8.2",
+    "illuminate/console": "^11.0|^12.0",
+    "illuminate/support": "^11.0|^12.0",
+    "ultrst-armada/gutlv": "^0.1",
+    "ultrst-armada/krnllv": "^0.1",
+    "ultrst-armada/frnllv": "^0.1",
+    "ultrst-armada/klokslv": "^0.1",
+    "ultrst-armada/flokslv": "^0.1"
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/dinilmusick/GutLV"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/dinilmusick/KrnlLV"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/dinilmusick/FrnlLV"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/dinilmusick/KloksLV"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/dinilmusick/FloksLV"
+    }
+  ],
+  "extra": {
+    "branch-alias": {
+      "dev-main": "0.1.x-dev"
+    },
+    "laravel": {
+      "providers": [
+        "SkipoLV\\SkipoLVServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
