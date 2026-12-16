@@ -1,58 +1,29 @@
 {
-  "name": "ultrst-armada/skipolv",
-  "description": "SkipoLV Laravel application composition, scaffolding, and verification engine",
-  "type": "library",
-  "license": "MIT",
-  "autoload": {
-    "psr-4": {
-      "SkipoLV\\": "src/"
-    }
-  },
-  "bin": [
-    "bin/skipo"
-  ],
-  "require": {
-    "php": ">=8.2",
-    "illuminate/console": "^11.0|^12.0",
-    "illuminate/support": "^11.0|^12.0",
-    "ultrst-armada/gutlv": "^0.1",
-    "ultrst-armada/krnllv": "^0.1",
-    "ultrst-armada/frnllv": "^0.1",
-    "ultrst-armada/klokslv": "^0.1",
-    "ultrst-armada/flokslv": "^0.1"
-  },
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/GutLV"
+    "name": "ultrst-armada/skipolv",
+    "description": "Skipo Application Framework for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ultrst-armada/gutlv": "dev-main",
+        "ultrst-armada/krnllv": "dev-main",
+        "ultrst-armada/frnllv": "dev-main",
+        "ultrst-armada/klokslv": "dev-main",
+        "ultrst-armada/flokslv": "dev-main"
     },
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/KrnlLV"
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
     },
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/FrnlLV"
+    "autoload": {
+        "psr-4": {
+            "SkipoLV\\": "src/"
+        }
     },
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/KloksLV"
+    "autoload-dev": {
+        "psr-4": {
+            "SkipoLV\\Tests\\": "tests/"
+        }
     },
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/FloksLV"
-    }
-  ],
-  "extra": {
-    "branch-alias": {
-      "dev-main": "0.1.x-dev"
-    },
-    "laravel": {
-      "providers": [
-        "SkipoLV\\SkipoLVServiceProvider"
-      ]
-    }
-  },
-  "minimum-stability": "dev",
-  "prefer-stable": true
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
